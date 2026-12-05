@@ -16,7 +16,7 @@ Building AI agents, data pipelines, real-world websites and Web3 apps.
 | [**Uğur Mermer website**](https://github.com/epoch2030/Local-business) | Live website for an Istanbul marble & gravestone business in 6 languages (incl. right-to-left Arabic). A dependency-free Node.js script generates 79 pages from JSON, deployed with GitHub Actions. Schema.org SEO, AVIF/WebP images (hero cut from 1.5 MB to 60 KB), CSP, no tracking. [mermerugur.com.tr](https://mermerugur.com.tr) | JavaScript · Node.js · GitHub Actions |
 | [**browser-code-explorer**](https://github.com/epoch2030/browser-code-explorer) | AI-powered browser agent that explores a GitHub repository with Playwright and writes architecture, dependency and code-analysis reports | Python · Playwright · AST |
 | [**arc-usdc-checkout**](https://github.com/epoch2030/arc-usdc-checkout) | Storefront that accepts USDC on Arc Testnet, verifies every payment onchain in the backend and delivers the product automatically. [Live demo](https://arc-usdc-store.vercel.app) | Next.js · TypeScript · Web3 |
-| [**X Verified Takip**](https://github.com/epoch2030/X-takip-arac-) | Chrome extension that follows the verified followers of chosen X accounts, with priority order, rate limits and per-account profiles | JavaScript · Chrome Extension |
+| [**X Verified Follow**](https://github.com/epoch2030/X-takip-arac-) | Chrome extension that follows the verified followers of chosen X accounts, with priority order, rate limits and per-account profiles | JavaScript · Chrome Extension |
 | [**ai-data-engineering**](https://github.com/epoch2030/ai-data-engineering) | Day-by-day learning log: Python, SQL, PySpark, Microsoft Fabric, Google Cloud, BigQuery and RAG | Jupyter · PySpark · SQL |
 
 ## 🛠️ Tech stack
